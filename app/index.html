@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BudgetNest — a household budget planner that runs entirely offline. Track income, plan spending by category, watch your savings nest egg grow.">
+<title>BudgetNest — Household Budget Planner</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="40" height="40"><ellipse cx="24" cy="34" rx="20" ry="8" fill="#8a5a2b"/><ellipse cx="24" cy="31" rx="17" ry="6" fill="#a9743c"/><ellipse cx="17" cy="24" rx="7" ry="9" fill="#f6c453" transform="rotate(-12 17 24)"/><ellipse cx="31" cy="24" rx="7" ry="9" fill="#7fb069" transform="rotate(12 31 24)"/><ellipse cx="24" cy="20" rx="7" ry="9" fill="#e07a5f"/></svg>
+    </span>
+    <span class="brand-text"><strong>BudgetNest</strong><small>Your household budget, feathered together</small></span>
+  </a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/planner" data-nav="planner">Planner</a>
+    <a href="#/expenses" data-nav="expenses">Expenses</a>
+    <a href="#/goals" data-nav="goals">Savings Goals</a>
+    <a href="#/tips" data-nav="tips">Tips</a>
+  </nav>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="site-footer">
+  <p>BudgetNest keeps every number on your own device — no account, no network, no fees. Your data is saved in this browser only.</p>
+  <p><a href="#/tips">Money tips</a> · <a href="#/planner">Plan this month</a> · <a href="#/goals">Grow the nest egg</a></p>
+</footer>
+</body>
+</html>
